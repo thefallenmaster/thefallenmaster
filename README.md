@@ -15,13 +15,13 @@
 **<h3 align="left">Connect with me:</h3>** 
 <p align="left"><a href="https://github.com/thefallenmaster" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 16px"></a>   <a href="https://www.reddit.com/user/Ecstatic_Scallion573/" target="_blank"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" height="28" style="margin-right: 16px"></a></p>
 
- <h3 align="left">🎯 Passionate student and aspiring full-stack developer, skilled in Java, Python, HTML, and MySQL. Focused on building creative, efficient, and user-friendly projects while continuously exploring new technologies and sharpening coding skills for real-world impact.
+ <h3 align="left">🎯 Passionate Data Science student with skills in Python, SQL, Machine Learning, Data Analysis, and Data Visualization. Focused on transforming data into meaningful insights, building predictive models, and creating data-driven solutions while continuously exploring new technologies and enhancing analytical skills for real-world impact.
 </h3>
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 💼 I'm currently working on: **💻 Developing a App For InternetArchive Site**
-- 🌱 I'm currently learning: **📚 Exploring Kotlin**
+- 💼 I'm currently working on: **💻 Developing a Chess Engine**
+- 🌱 I'm currently learning: **📚 Exploring Matlab**
 - 💬 Ask me about: **💡 Java,C,Python,MySQL**
 - ⚡ Fun fact: **⚔️ I once fixed a bug faster than a samurai draws his sword!**
 
