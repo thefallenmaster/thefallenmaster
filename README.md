@@ -15,7 +15,7 @@
     <a href="https://buymeacoffee.com/thefallenmaster">
       <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=thefallenmaster&label=VIEWS&color=e73737&style=for-the-badge" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=thefallenmaster&label=VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile views" />
   </p>
 </div>
 
@@ -44,9 +44,9 @@ Passionate Data Science student turning raw data into clear insights and predict
 
 **Data Science & Analytics**
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0e1118?style=for-the-badge&logo=scikitlearn&logoColor=e73737)
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-0e1118?style=for-the-badge&logo=pandas&logoColor=e73737)
-![Data Visualization](https://img.shields.io/badge/Data%20Visualization-0e1118?style=for-the-badge&logo=plotly&logoColor=e73737)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=38bdf8)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-0d1117?style=for-the-badge&logo=pandas&logoColor=38bdf8)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-0d1117?style=for-the-badge&logo=plotly&logoColor=38bdf8)
 
 ---
 
@@ -54,7 +54,7 @@ Passionate Data Science student turning raw data into clear insights and predict
 
 <div align="center">
   <a href="https://github.com/thefallenmaster">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=thefallenmaster&bg_color=0e1118&color=e73737&line=e73737&point=ffffff&area=true&area_color=e73737&title_color=e73737&hide_border=true&custom_title=Gauthambala's%20Contribution%20Graph" width="100%" alt="Gauthambala's Contribution Graph" />
+    <img src="./assets/contribution-graph.svg" width="100%" alt="Gauthambala's Contribution Graph" />
   </a>
 </div>
 
