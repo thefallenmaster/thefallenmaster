@@ -32,6 +32,15 @@ Passionate Data Science student turning raw data into clear insights and predict
 
 ---
 
+### 🚀 Projects
+
+- **[aistudio-cli](https://github.com/thefallenmaster/aistudio-cli)** — Fast Google AI Studio CLI fork of `gemini-cli` with live model discovery, `/model set`, `/effort`, and `/update` probing.
+- **[Folio](https://github.com/thefallenmaster/Folio)** — Private, offline-first Android file vault built with Kotlin and Jetpack Compose.
+- **[ArchiveOne](https://github.com/thefallenmaster/ArchiveOne)** — Open-source Android client for Internet Archive with search, media, PDF, and offline downloads.
+- **[CleanTerms](https://github.com/thefallenmaster/CleanTerms)** — Privacy-first, client-side Terms & Conditions and Privacy Policy red-flag scanner with plain-English explanations.
+
+---
+
 ### 🛠️ Tech Stack & Skills
 
 **Languages & Databases**
@@ -57,4 +66,3 @@ Passionate Data Science student turning raw data into clear insights and predict
     <img src="./assets/contribution-graph.svg" width="100%" alt="Gauthambala's Contribution Graph" />
   </a>
 </div>
-
