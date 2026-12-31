@@ -23,7 +23,7 @@
 
 ### 🎯 About Me
 
-Passionate Data Science student turning raw data into clear insights and predictive models. Focused on practical, data-driven solutions — while sharpening low-level and algorithmic problem-solving skills on the side.
+Data Science student building practical ML, CLI, and privacy-first software while sharpening low-level algorithmic skills.
 
 - ♟️ **Building:** A Chess Engine from scratch
 - 🌱 **Exploring:** MATLAB for numerical & analytical computing
